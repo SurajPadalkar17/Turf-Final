@@ -1,0 +1,192 @@
+.home {}
+
+/* Hero */
+.hero {
+  position: relative;
+  padding: 80px var(--space-lg) 60px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 420px;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  animation: fadeIn 0.6s ease;
+}
+
+.heroTitle {
+  font-size: var(--font-4xl);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.highlight {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heroSub {
+  color: var(--color-text-secondary);
+  font-size: var(--font-lg);
+  max-width: 500px;
+}
+
+.heroGlow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 212, 170, 0.08) 0%, transparent 70%);
+  top: -200px;
+  right: -100px;
+  pointer-events: none;
+}
+
+/* Sections */
+.section {
+  padding: var(--space-3xl) 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-xl);
+}
+
+.sectionTitle {
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  margin-bottom: var(--space-xl);
+}
+
+.sectionHeader .sectionTitle { margin-bottom: 0; }
+
+.viewAll {
+  color: var(--color-primary) !important;
+  font-weight: 600;
+  font-size: var(--font-sm);
+}
+
+/* Sport Grid */
+.sportGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: var(--space-md);
+}
+
+.sportCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-lg) var(--space-md);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text) !important;
+  transition: all var(--transition-base);
+}
+
+.sportCard:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-glow);
+}
+
+.sportIcon { font-size: 2rem; }
+
+.sportName {
+  font-size: var(--font-sm);
+  font-weight: 600;
+}
+
+/* Turf Grid */
+.turfGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.skeletonCard {
+  height: 320px;
+  border-radius: var(--radius-lg);
+}
+
+/* City Grid */
+.cityGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--space-md);
+}
+
+.cityCard {
+  padding: var(--space-lg);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text) !important;
+  transition: all var(--transition-base);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cityCard:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.cityName { font-weight: 600; }
+
+.cityCount {
+  font-size: var(--font-sm);
+  color: var(--color-text-muted);
+}
+
+/* Features */
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-lg);
+}
+
+.feature {
+  padding: var(--space-xl);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.feature h3 {
+  font-size: var(--font-base);
+  margin: var(--space-sm) 0;
+}
+
+.feature p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-sm);
+  line-height: 1.6;
+}
+
+.featureIcon { font-size: 2.2rem; }
+
+@media (max-width: 768px) {
+  .heroTitle { font-size: var(--font-3xl); }
+  .heroSub { font-size: var(--font-base); }
+  .hero { padding: 50px var(--space-md); min-height: 350px; }
+}
+
+@media (max-width: 480px) {
+  .heroTitle { font-size: var(--font-2xl); }
+  .turfGrid { grid-template-columns: 1fr; }
+}
